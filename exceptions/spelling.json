@@ -13,23 +13,30 @@
     "Unloading"
   ],
   "browser/browser/aboutUnloads.ftl:about-unloads-memory-in-mb": [
-    "maxFractionalUnits",
-    "mem"
+    "mem",
+    "maxFractionalUnits"
   ],
   "browser/browser/aboutUnloads.ftl:about-unloads-memory-in-mb-tooltip.title": [
-    "maxFractionalUnits",
-    "mem"
+    "mem",
+    "maxFractionalUnits"
+  ],
+  "browser/browser/aboutUnloads.ftl:about-unloads-memory-in-mb-tooltip2.title": [
+    "mem",
+    "maximumFractionDigits"
+  ],
+  "browser/browser/aboutUnloads.ftl:about-unloads-memory-in-mb2": [
+    "mem",
+    "maximumFractionDigits"
   ],
   "browser/browser/addonNotifications.ftl:addon-downloading-and-verifying": [
-    "comp",
     "comp"
   ],
   "browser/browser/addonNotifications.ftl:addon-local-install-error-network-failure": [
     "filesystem"
   ],
   "browser/browser/addonNotifications.ftl:site-permission-install-first-prompt-midi-header": [
-    "Digital",
     "Instrument",
+    "Digital",
     "Interface"
   ],
   "browser/browser/aiFeatures.ftl:smart-window-model-custom-name.placeholder": [
@@ -51,12 +58,16 @@
   "browser/browser/aiWindowContent.ftl:action-log-searching-web-with-exa": [
     "Exa"
   ],
+  "browser/browser/appmenu.ftl:profiler-popup-presets-benchmark-description": [
+    "Speedometer",
+    "overhead"
+  ],
   "browser/browser/appmenu.ftl:profiler-popup-presets-debug-description": [
     "Overhead"
   ],
   "browser/browser/appmenu.ftl:profiler-popup-presets-ml-description": [
-    "learning",
-    "machine"
+    "machine",
+    "learning"
   ],
   "browser/browser/appmenu.ftl:profiler-popup-presets-ml-label.label": [
     "Machine",
@@ -69,9 +80,9 @@
     "overhead"
   ],
   "browser/browser/backgroundtasks/defaultagent.ftl:default-browser-agent-task-description": [
-    "DisableDefaultBrowserAgent",
+    "default-browser-agent.enabled",
     "config",
-    "default-browser-agent.enabled"
+    "DisableDefaultBrowserAgent"
   ],
   "browser/browser/browser.ftl:decoder-doctor-no-codecs-linux-message": [
     "codec"
@@ -98,20 +109,17 @@
     "pdf"
   ],
   "browser/browser/browser.ftl:quickactions-cmd-firefoxview": [
-    "view",
     "view"
   ],
   "browser/browser/browser.ftl:quickactions-cmd-inspector2": [
-    "devtools",
-    "inspector"
+    "inspector",
+    "devtools"
   ],
   "browser/browser/browser.ftl:quickactions-cmd-labs": [
     "lab",
     "labs"
   ],
   "browser/browser/browser.ftl:quickactions-cmd-manageai": [
-    "ia",
-    "ia",
     "ia"
   ],
   "browser/browser/browser.ftl:quickactions-cmd-mute": [
@@ -186,11 +194,9 @@
   ],
   "browser/browser/genai.ftl:genai-settings-chat-claude-links": [
     "Anthropic",
-    "Anthropic",
     "Claude"
   ],
   "browser/browser/genai.ftl:genai-settings-chat-copilot-links": [
-    "Copilot",
     "Copilot",
     "Experiences"
   ],
@@ -198,17 +204,16 @@
     "Apps"
   ],
   "browser/browser/genai.ftl:genai-settings-chat-huggingchat-links": [
-    "Face",
-    "Hugging",
     "HuggingChat",
-    "HuggingChat"
+    "Hugging",
+    "Face"
   ],
   "browser/browser/genai.ftl:genai-settings-chat-lechat-links-2": [
     "Vibe"
   ],
   "browser/browser/genai.ftl:genai-settings-chat-localhost-links": [
-    "Innovation",
-    "llamafile"
+    "llamafile",
+    "Innovation"
   ],
   "browser/browser/migrationWizard.ftl:migration-wizard-migrator-display-name-arc": [
     "Arc"
@@ -302,9 +307,6 @@
   "browser/browser/newtab/newtab.ftl:newtab-clock-city-za-johannesburg": [
     "Johannesburg"
   ],
-  "browser/browser/newtab/newtab.ftl:newtab-crossword-menu-powered-by-particle": [
-    "Particle"
-  ],
   "browser/browser/newtab/newtab.ftl:newtab-custom-widget-wrexhamafc.label": [
     "Wrexham"
   ],
@@ -347,6 +349,12 @@
   ],
   "browser/browser/pageInfo.ftl:general-quirks-mode.value": [
     "Quirks"
+  ],
+  "browser/browser/permissions.ftl:perm-midi-share-sysex-with-file": [
+    "SysEx"
+  ],
+  "browser/browser/permissions.ftl:perm-midi-share-sysex-with-site": [
+    "SysEx"
   ],
   "browser/browser/placesPrompts.ftl:places-load-js-data-url-error": [
     "javascript"
@@ -501,21 +509,37 @@
     "sign-on"
   ],
   "browser/browser/preferences/preferences.ftl:global-privacy-control-search": [
-    "Control",
-    "Global"
+    "Global",
+    "Control"
   ],
   "browser/browser/preferences/preferences.ftl:permissions-block-popups-exceptions-button4.searchkeywords": [
     "popup"
   ],
   "browser/browser/preferences/preferences.ftl:preferences-ai-controls-block-ai-description": [
-    "learning",
-    "machine"
+    "machine",
+    "learning"
   ],
   "browser/browser/preferences/preferences.ftl:preferences-ai-controls-sidebar-chatbot-group.description": [
     "Anthropic",
-    "ChatGPT",
     "Claude",
+    "ChatGPT",
     "Copilot"
+  ],
+  "browser/browser/preferences/preferences.ftl:preferences-doh-advanced-button-off.description": [
+    "over"
+  ],
+  "browser/browser/preferences/preferences.ftl:preferences-doh-advanced-button-on.description": [
+    "over"
+  ],
+  "browser/browser/preferences/preferences.ftl:preferences-doh-heuristic-google": [
+    "SafeSearch"
+  ],
+  "browser/browser/preferences/preferences.ftl:preferences-doh-heuristic-zscaler-canary": [
+    "Zscaler",
+    "Shift"
+  ],
+  "browser/browser/preferences/preferences.ftl:preferences-doh-off-reason-manual": [
+    "config"
   ],
   "browser/browser/preferences/preferences.ftl:preferences-etp-rfp-warning-message.message": [
     "Resist"
@@ -552,30 +576,29 @@
     "search"
   ],
   "browser/browser/speechDispatcher.ftl:speech-dispatcher-lib-missing": [
-    "Dispatcher",
-    "Speech"
+    "Speech",
+    "Dispatcher"
   ],
   "browser/browser/speechDispatcher.ftl:speech-dispatcher-lib-too-old": [
-    "Dispatcher",
-    "Speech"
+    "Speech",
+    "Dispatcher"
   ],
   "browser/browser/speechDispatcher.ftl:speech-dispatcher-missing-symbol": [
-    "Dispatcher",
-    "Speech"
+    "Speech",
+    "Dispatcher"
   ],
   "browser/browser/speechDispatcher.ftl:speech-dispatcher-no-voices": [
-    "Dispatcher",
-    "Speech"
+    "Speech",
+    "Dispatcher"
   ],
   "browser/browser/speechDispatcher.ftl:speech-dispatcher-open-fail": [
-    "Dispatcher",
-    "Speech"
+    "Speech",
+    "Dispatcher"
   ],
   "browser/browser/tabbrowser.ftl:tab-note-editor-character-limit": [
-    "maxAllowedCharacters",
     "totalCharacters",
     "useGrouping",
-    "useGrouping"
+    "maxAllowedCharacters"
   ],
   "browser/chrome/browser/browser.properties:decoder.noCodecsLinux.message": [
     "codec"
@@ -653,15 +676,12 @@
     "BrandShortName"
   ],
   "browser/installer/custom.properties:WARN_MANUALLY_CLOSE_APP_INSTALL": [
-    "BrandShortName",
     "BrandShortName"
   ],
   "browser/installer/custom.properties:WARN_MANUALLY_CLOSE_APP_REFRESH": [
-    "BrandShortName",
     "BrandShortName"
   ],
   "browser/installer/custom.properties:WARN_MANUALLY_CLOSE_APP_UNINSTALL": [
-    "BrandShortName",
     "BrandShortName"
   ],
   "browser/installer/custom.properties:WARN_MIN_SUPPORTED_CPU_MSG": [
@@ -731,7 +751,6 @@
     "BrandFullNameDA"
   ],
   "browser/installer/mui.properties:MUI_UNTEXT_WELCOME_INFO_TEXT": [
-    "BrandFullNameDA",
     "BrandFullNameDA"
   ],
   "browser/installer/mui.properties:MUI_UNTEXT_WELCOME_INFO_TITLE": [
@@ -783,13 +802,12 @@
     "Maintenance"
   ],
   "devtools/client/aboutdebugging.ftl:about-debugging-browser-version-too-recent": [
-    "buildID",
     "buildID"
   ],
   "devtools/client/aboutdebugging.ftl:about-debugging-tmp-extension-install-message": [
+    "manifest.json",
     ".xpi",
-    ".zip",
-    "manifest.json"
+    ".zip"
   ],
   "devtools/client/accessibility.ftl:accessibility-keyboard-issue-mouse-only": [
     "clickable"
@@ -810,8 +828,8 @@
     "fieldset"
   ],
   "devtools/client/accessibility.ftl:accessibility-text-label-issue-fieldset-legend2": [
-    "fieldset",
-    "legend"
+    "legend",
+    "fieldset"
   ],
   "devtools/client/accessibility.ftl:accessibility-text-label-issue-figure": [
     "caption"
@@ -829,8 +847,29 @@
   "devtools/client/accessibility.properties:accessibility.simulation.deuteranopia": [
     "green"
   ],
+  "devtools/client/animation-inspector.ftl:animation-inspector-time-seconds": [
+    "maximumFractionDigits"
+  ],
+  "devtools/client/animation-inspector.ftl:animation-inspector-timeline-milliseconds": [
+    "maximumFractionDigits",
+    "useGrouping"
+  ],
+  "devtools/client/animation-inspector.ftl:animation-inspector-timeline-seconds": [
+    "maximumFractionDigits",
+    "minimumFractionDigits",
+    "useGrouping"
+  ],
+  "devtools/client/animation-inspector.ftl:animation-inspector-tooltip-timing-function": [
+    "timing"
+  ],
   "devtools/client/animationinspector.properties:player.animationTimingFunctionLabel": [
     "timing"
+  ],
+  "devtools/client/debugger.ftl:debugger-source-tree-add-override.label": [
+    "override"
+  ],
+  "devtools/client/debugger.ftl:debugger-source-tree-remove-override.label": [
+    "override"
   ],
   "devtools/client/debugger.properties:editor.conditionalPanel.logPoint.placeholder2": [
     "displayName"
@@ -851,8 +890,8 @@
     "override"
   ],
   "devtools/client/debugger.properties:projectTextSearch.excludePatterns.placeholder": [
-    "app.js",
-    "node_modules"
+    "node_modules",
+    "app.js"
   ],
   "devtools/client/debugger.properties:settings.enableSourceMapIgnoreList.tooltip": [
     "x_google_ignoreList"
@@ -888,18 +927,16 @@
     "Capturing"
   ],
   "devtools/client/inspector.properties:eventsTooltip.unknownLocationExplanation": [
-    "Babel",
-    "transpiled"
+    "transpiled",
+    "Babel"
   ],
   "devtools/client/inspector.properties:markupView.display.flex.tooltiptext2": [
-    "flexbox",
     "flexbox"
   ],
   "devtools/client/inspector.properties:markupView.display.flowRoot.tooltiptext": [
     "element"
   ],
   "devtools/client/inspector.properties:markupView.display.inlineFlex.tooltiptext2": [
-    "flexbox",
     "flexbox"
   ],
   "devtools/client/inspector.properties:markupView.overflowBadge.label": [
@@ -909,7 +946,6 @@
     "overflow"
   ],
   "devtools/client/inspector.properties:markupView.scrollableBadge.interactive.tooltip": [
-    "overflow",
     "overflow"
   ],
   "devtools/client/inspector.properties:markupView.scrollableBadge.tooltip": [
@@ -931,14 +967,26 @@
     "shallow"
   ],
   "devtools/client/memory.properties:shortest-paths.header": [
-    "Collector",
-    "Garbage"
+    "Garbage",
+    "Collector"
   ],
   "devtools/client/netmonitor.ftl:network-menu-summary-tooltip-domcontentloaded.title": [
     "DOMContentLoaded"
   ],
   "devtools/client/netmonitor.ftl:network-menu-summary-tooltip-load.title": [
     "load"
+  ],
+  "devtools/client/netmonitor.ftl:network-request-list-copy-as-curl-posix.label": [
+    "cURL"
+  ],
+  "devtools/client/netmonitor.ftl:network-request-list-copy-as-curl-windows.label": [
+    "cURL"
+  ],
+  "devtools/client/netmonitor.ftl:network-request-list-copy-as-curl.label": [
+    "cURL"
+  ],
+  "devtools/client/netmonitor.ftl:network-request-list-copy-as-powershell.label": [
+    "PowerShell"
   ],
   "devtools/client/netmonitor.properties:earlyHintsResponseHeaders": [
     "Early",
@@ -1007,9 +1055,18 @@
     "num",
     "maxFractionalUnits"
   ],
+  "devtools/client/perftools.ftl:perftools-memory-unit-b2": [
+    "num",
+    "maximumFractionDigits"
+  ],
   "devtools/client/perftools.ftl:perftools-memory-unit-eib": [
     "num",
     "maxFractionalUnits",
+    "EiB"
+  ],
+  "devtools/client/perftools.ftl:perftools-memory-unit-eib2": [
+    "num",
+    "maximumFractionDigits",
     "EiB"
   ],
   "devtools/client/perftools.ftl:perftools-memory-unit-gib": [
@@ -1017,9 +1074,19 @@
     "maxFractionalUnits",
     "GiB"
   ],
+  "devtools/client/perftools.ftl:perftools-memory-unit-gib2": [
+    "num",
+    "maximumFractionDigits",
+    "GiB"
+  ],
   "devtools/client/perftools.ftl:perftools-memory-unit-kib": [
     "num",
     "maxFractionalUnits",
+    "KiB"
+  ],
+  "devtools/client/perftools.ftl:perftools-memory-unit-kib2": [
+    "num",
+    "maximumFractionDigits",
     "KiB"
   ],
   "devtools/client/perftools.ftl:perftools-memory-unit-mib": [
@@ -1027,9 +1094,19 @@
     "maxFractionalUnits",
     "MiB"
   ],
+  "devtools/client/perftools.ftl:perftools-memory-unit-mib2": [
+    "num",
+    "maximumFractionDigits",
+    "MiB"
+  ],
   "devtools/client/perftools.ftl:perftools-memory-unit-pib": [
     "num",
     "maxFractionalUnits",
+    "PiB"
+  ],
+  "devtools/client/perftools.ftl:perftools-memory-unit-pib2": [
+    "num",
+    "maximumFractionDigits",
     "PiB"
   ],
   "devtools/client/perftools.ftl:perftools-memory-unit-tib": [
@@ -1037,9 +1114,19 @@
     "maxFractionalUnits",
     "TiB"
   ],
+  "devtools/client/perftools.ftl:perftools-memory-unit-tib2": [
+    "num",
+    "maximumFractionDigits",
+    "TiB"
+  ],
   "devtools/client/perftools.ftl:perftools-memory-unit-yib": [
     "num",
     "maxFractionalUnits",
+    "YiB"
+  ],
+  "devtools/client/perftools.ftl:perftools-memory-unit-yib2": [
+    "num",
+    "maximumFractionDigits",
     "YiB"
   ],
   "devtools/client/perftools.ftl:perftools-memory-unit-zib": [
@@ -1047,12 +1134,21 @@
     "maxFractionalUnits",
     "ZiB"
   ],
+  "devtools/client/perftools.ftl:perftools-memory-unit-zib2": [
+    "num",
+    "maximumFractionDigits",
+    "ZiB"
+  ],
+  "devtools/client/perftools.ftl:perftools-presets-benchmark-description": [
+    "Speedometer",
+    "overhead"
+  ],
   "devtools/client/perftools.ftl:perftools-presets-debug-description": [
     "Overhead"
   ],
   "devtools/client/perftools.ftl:perftools-presets-ml-description2": [
-    "learning",
-    "machine"
+    "machine",
+    "learning"
   ],
   "devtools/client/perftools.ftl:perftools-presets-ml-label": [
     "Machine",
@@ -1068,37 +1164,41 @@
     "interval",
     "maxFractionalUnits"
   ],
+  "devtools/client/perftools.ftl:perftools-range-interval-milliseconds2": [
+    "interval",
+    "maximumFractionDigits"
+  ],
   "devtools/client/perftools.ftl:perftools-thread-gecko-main.title": [
     "parent"
   ],
   "devtools/client/perftools.ftl:perftools-thread-jvm-arch-disk-io.title": [
     "Dispatcher",
-    "Kotlin",
-    "coroutine"
+    "coroutine",
+    "Kotlin"
   ],
   "devtools/client/perftools.ftl:perftools-thread-jvm-default-dispatcher.title": [
     "Dispatcher",
-    "Kotlin",
-    "coroutine"
+    "coroutine",
+    "Kotlin"
   ],
   "devtools/client/perftools.ftl:perftools-thread-jvm-nimbus.title": [
     "Nimbus"
   ],
   "devtools/client/perftools.ftl:perftools-thread-render-backend.title": [
-    "RenderBackend",
-    "WebRender"
+    "WebRender",
+    "RenderBackend"
   ],
   "devtools/client/perftools.ftl:perftools-thread-renderer.title": [
-    "OpenGL",
-    "WebRender"
+    "WebRender",
+    "OpenGL"
   ],
   "devtools/client/perftools.ftl:perftools-thread-task-controller.title": [
     "TaskController"
   ],
   "devtools/client/perftools.ftl:perftools-thread-timer.title": [
-    "nsITimer",
+    "setTimeout",
     "setInterval",
-    "setTimeout"
+    "nsITimer"
   ],
   "devtools/client/perftools.ftl:pref-thread-stream-trans.title": [
     "stream"
@@ -1119,8 +1219,8 @@
     "stdout"
   ],
   "devtools/client/startup.properties:traceOnNextInteraction": [
-    "keydown",
-    "mousedown"
+    "mousedown",
+    "keydown"
   ],
   "devtools/client/storage.ftl:storage-table-headers-cookies-expires": [
     "Max-Age"
@@ -1236,8 +1336,8 @@
     "ruby"
   ],
   "devtools/client/tooltips.ftl:inactive-css-not-absolutely-positioned-item-fix": [
-    "absolute",
-    "position"
+    "position",
+    "absolute"
   ],
   "devtools/client/tooltips.ftl:inactive-css-not-absolutely-positioned-item-fix-1": [
     "position",
@@ -1286,10 +1386,10 @@
   ],
   "devtools/client/tooltips.ftl:inactive-css-not-for-internal-table-elements-except-table-cells-fix": [
     "table-column",
-    "table-column-group",
-    "table-footer-group",
     "table-row",
-    "table-row-group"
+    "table-column-group",
+    "table-row-group",
+    "table-footer-group"
   ],
   "devtools/client/tooltips.ftl:inactive-css-not-for-internal-table-elements-except-table-cells-fix-1": [
     "table-column",
@@ -1301,10 +1401,10 @@
   "devtools/client/tooltips.ftl:inactive-css-not-for-internal-table-elements-fix": [
     "table-cell",
     "table-column",
-    "table-column-group",
-    "table-footer-group",
     "table-row",
-    "table-row-group"
+    "table-column-group",
+    "table-row-group",
+    "table-footer-group"
   ],
   "devtools/client/tooltips.ftl:inactive-css-not-for-internal-table-elements-fix-1": [
     "table-cell",
@@ -1315,8 +1415,8 @@
     "table-footer-group"
   ],
   "devtools/client/tooltips.ftl:inactive-css-not-grid-or-absolutely-positioned-item-fix": [
-    "absolute",
-    "position"
+    "position",
+    "absolute"
   ],
   "devtools/client/tooltips.ftl:inactive-css-not-grid-or-absolutely-positioned-item-fix-1": [
     "position",
@@ -1329,8 +1429,8 @@
     "columns:2"
   ],
   "devtools/client/tooltips.ftl:inactive-css-not-grid-or-flex-or-absolutely-positioned-item-fix": [
-    "absolute",
-    "position"
+    "position",
+    "absolute"
   ],
   "devtools/client/tooltips.ftl:inactive-css-not-grid-or-flex-or-absolutely-positioned-item-fix-1": [
     "position",
@@ -1381,8 +1481,8 @@
   ],
   "devtools/client/tooltips.ftl:inactive-css-resize": [
     "overflow",
-    "textarea",
-    "visible"
+    "visible",
+    "textarea"
   ],
   "devtools/client/tooltips.ftl:inactive-css-resize-fix": [
     "overflow",
@@ -1402,8 +1502,8 @@
     "font-size"
   ],
   "devtools/client/tooltips.ftl:inactive-css-text-wrap-balance-fragmented-fix": [
-    "avoid",
-    "page-break-inside"
+    "page-break-inside",
+    "avoid"
   ],
   "devtools/client/tooltips.ftl:inactive-css-text-wrap-balance-fragmented-fix-1": [
     "page-break-inside",
@@ -1414,15 +1514,11 @@
   ],
   "devtools/client/tooltips.ftl:inactive-scroll-padding-when-not-scroll-container-fix": [
     "overflow",
-    "overflow",
-    "overflow",
     "scroll"
   ],
   "devtools/client/tooltips.ftl:inactive-scroll-padding-when-not-scroll-container-fix-1": [
     "overflow",
-    "overflow",
-    "scroll",
-    "overflow"
+    "scroll"
   ],
   "devtools/client/tooltips.ftl:inactive-text-overflow-when-no-overflow": [
     "overflow"
@@ -1452,8 +1548,8 @@
     "fieldset"
   ],
   "devtools/shared/accessibility.properties:accessibility.text.label.issue.fieldset.legend2": [
-    "fieldset",
-    "legend"
+    "legend",
+    "fieldset"
   ],
   "devtools/shared/accessibility.properties:accessibility.text.label.issue.figure": [
     "caption"
@@ -1550,15 +1646,14 @@
     "entryTypes"
   ],
   "dom/chrome/dom/dom.properties:BadOpaqueInterceptionRequestModeWithURL": [
+    "Opaque",
     "FetchEvent",
-    "Opaque",
-    "Opaque",
     "RequestMode",
     "no-cors"
   ],
   "dom/chrome/dom/dom.properties:BadOpaqueRedirectInterceptionWithURL": [
-    "FetchEvent",
-    "Opaqueredirect"
+    "Opaqueredirect",
+    "FetchEvent"
   ],
   "dom/chrome/dom/dom.properties:BadRedirectModeInterceptionWithURL": [
     "RedirectMode",
@@ -1572,8 +1667,8 @@
     "AudioContext"
   ],
   "dom/chrome/dom/dom.properties:CKEditor4CompatHackWarning": [
-    "CKEditor",
-    "timing"
+    "timing",
+    "CKEditor"
   ],
   "dom/chrome/dom/dom.properties:CSSContainerRuleSingleConditionWarning": [
     "CSSContainerRule.containerName",
@@ -1598,21 +1693,21 @@
   ],
   "dom/chrome/dom/dom.properties:DocumentReleaseCaptureWarning": [
     "Document.releaseCapture",
-    "Element",
     "Element.releasePointerCapture",
+    "Element",
     "releasePointerCapture"
   ],
   "dom/chrome/dom/dom.properties:DocumentWriteIgnored": [
     "document.write"
   ],
   "dom/chrome/dom/dom.properties:DrawWindowCanvasRenderingContext2DWarning": [
-    "Add-ons",
-    "CanvasRenderingContext2D",
-    "WebExtensions",
-    "captureTab",
     "drawWindow",
+    "CanvasRenderingContext2D",
+    "tabs.captureTab",
+    "Add-ons",
+    "WebExtensions",
     "tabs",
-    "tabs.captureTab"
+    "captureTab"
   ],
   "dom/chrome/dom/dom.properties:EditContextCharacterBoundsWarning": [
     "EditContext.updateCharacterBounds",
@@ -1621,15 +1716,15 @@
     "updateCharacterBounds"
   ],
   "dom/chrome/dom/dom.properties:ElementReleaseCaptureWarning": [
-    "Element",
     "Element.releaseCapture",
     "Element.releasePointerCapture",
+    "Element",
     "releasePointerCapture"
   ],
   "dom/chrome/dom/dom.properties:ElementSetCaptureWarning": [
-    "Element",
     "Element.setCapture",
     "Element.setPointerCapture",
+    "Element",
     "setPointerCapture"
   ],
   "dom/chrome/dom/dom.properties:EmptyGetElementByIdParam": [
@@ -1641,7 +1736,6 @@
     "copy"
   ],
   "dom/chrome/dom/dom.properties:ExecCommandPasteDeniedNotInputDriven": [
-    "'paste",
     "document.execCommand"
   ],
   "dom/chrome/dom/dom.properties:External_AddSearchProviderWarning": [
@@ -1679,8 +1773,8 @@
     "focused"
   ],
   "dom/chrome/dom/dom.properties:GWTRichTextAreaCompatHackWarning": [
-    "RichTextArea",
-    "timing"
+    "timing",
+    "RichTextArea"
   ],
   "dom/chrome/dom/dom.properties:GamepadHandWarning": [
     "Gamepad.hand"
@@ -1717,12 +1811,11 @@
     "glitch"
   ],
   "dom/chrome/dom/dom.properties:IgnoringWillChangeOverBudgetWarning": [
-    "will-change",
     "will-change"
   ],
   "dom/chrome/dom/dom.properties:ImageBitmapRenderingContext_TransferImageBitmapWarning": [
-    "ImageBitmapRenderingContext.transferFromImageBitmap",
-    "ImageBitmapRenderingContext.transferImageBitmap"
+    "ImageBitmapRenderingContext.transferImageBitmap",
+    "ImageBitmapRenderingContext.transferFromImageBitmap"
   ],
   "dom/chrome/dom/dom.properties:ImportMapImportsEntryIgnored": [
     "Map"
@@ -1746,12 +1839,12 @@
     "IndexedDB"
   ],
   "dom/chrome/dom/dom.properties:InitMouseEventWarning": [
-    "MouseEvent",
-    "initMouseEvent"
+    "initMouseEvent",
+    "MouseEvent"
   ],
   "dom/chrome/dom/dom.properties:InitNSMouseEventWarning": [
-    "MouseEvent",
-    "initNSMouseEvent"
+    "initNSMouseEvent",
+    "MouseEvent"
   ],
   "dom/chrome/dom/dom.properties:InstallTriggerDeprecatedWarning": [
     "InstallTrigger"
@@ -1773,8 +1866,8 @@
     "this"
   ],
   "dom/chrome/dom/dom.properties:LocChangeFloodingPrevented": [
-    "History",
-    "Location"
+    "Location",
+    "History"
   ],
   "dom/chrome/dom/dom.properties:ManifestIdNotSameOrigin": [
     "start_url"
@@ -1798,29 +1891,27 @@
     "accent"
   ],
   "dom/chrome/dom/dom.properties:MathML_DeprecatedMoverNonExplicitAccentWarning": [
-    "accent",
     "accent"
   ],
   "dom/chrome/dom/dom.properties:MathML_DeprecatedMunderNonExplicitAccentunderWarning": [
-    "accentunder",
     "accentunder"
   ],
   "dom/chrome/dom/dom.properties:MediaCannotInitializePulseAudio": [
     "PulseAudio"
   ],
   "dom/chrome/dom/dom.properties:MediaEMENoCapabilitiesDeprecatedWarning": [
+    "navigator.requestMediaKeySystemAccess",
     "MediaKeySystemConfiguration",
     "audioCapabilities",
-    "navigator.requestMediaKeySystemAccess",
     "videoCapabilities"
   ],
   "dom/chrome/dom/dom.properties:MediaEMENoCodecsDeprecatedWarning": [
+    "navigator.requestMediaKeySystemAccess",
     "MediaKeySystemConfiguration",
     "audioCapabilities",
-    "codecs",
+    "videoCapabilities",
     "contentType",
-    "navigator.requestMediaKeySystemAccess",
-    "videoCapabilities"
+    "codecs"
   ],
   "dom/chrome/dom/dom.properties:MediaElementAudioSourceNodeCrossOrigin": [
     "createMediaElementSource"
@@ -1845,13 +1936,13 @@
     "libavcodec"
   ],
   "dom/chrome/dom/dom.properties:MediaWMFNeeded": [
-    "fix-video-audio-problems-firefox-windows",
-    "kb"
+    "kb",
+    "fix-video-audio-problems-firefox-windows"
   ],
   "dom/chrome/dom/dom.properties:MediaWidevineNoWMF": [
     "Widevine",
-    "fix-video-audio-problems-firefox-windows",
-    "kb"
+    "kb",
+    "fix-video-audio-problems-firefox-windows"
   ],
   "dom/chrome/dom/dom.properties:MouseEvent_MozPressureWarning": [
     "MouseEvent.mozPressure",
@@ -1861,9 +1952,9 @@
     "mozAudioCaptured"
   ],
   "dom/chrome/dom/dom.properties:MozCaptureStreamDeprecatedWarning": [
-    "captureStream",
     "mozCaptureStream",
-    "mozCaptureStreamUntilEnded"
+    "mozCaptureStreamUntilEnded",
+    "captureStream"
   ],
   "dom/chrome/dom/dom.properties:MozInputSourceWarning": [
     "MouseEvent.mozInputSource",
@@ -1895,19 +1986,19 @@
     "orientation.unlock"
   ],
   "dom/chrome/dom/dom.properties:NavigatorGetUserMediaWarning": [
-    "navigator.mediaDevices.getUserMedia",
-    "navigator.mozGetUserMedia"
+    "navigator.mozGetUserMedia",
+    "navigator.mediaDevices.getUserMedia"
   ],
   "dom/chrome/dom/dom.properties:NodeIteratorDetachWarning": [
-    "NodeIterator",
-    "detach"
+    "detach",
+    "NodeIterator"
   ],
   "dom/chrome/dom/dom.properties:NotificationsCrossOriginIframeRequestIsForbidden": [
     "top-level"
   ],
   "dom/chrome/dom/dom.properties:OffscreenCanvasToBlobWarning": [
-    "OffscreenCanvas.convertToBlob",
-    "OffscreenCanvas.toBlob"
+    "OffscreenCanvas.toBlob",
+    "OffscreenCanvas.convertToBlob"
   ],
   "dom/chrome/dom/dom.properties:OldZECompatHackWarning": [
     "timing"
@@ -1956,10 +2047,10 @@
     "section-3.1"
   ],
   "dom/chrome/dom/dom.properties:PushMessageBadEncryptionKeyHeader": [
-    "Content-Encoding",
-    "Crypto-Key",
-    "aesgcm",
     "dh",
+    "Crypto-Key",
+    "Content-Encoding",
+    "aesgcm",
     "section-4"
   ],
   "dom/chrome/dom/dom.properties:PushMessageBadPaddingError": [
@@ -1970,26 +2061,26 @@
     "section-3.1"
   ],
   "dom/chrome/dom/dom.properties:PushMessageBadSalt": [
-    "appendix-C",
+    "salt",
     "base64url",
     "rfc7515",
-    "salt",
+    "appendix-C",
     "section-3.1"
   ],
   "dom/chrome/dom/dom.properties:PushMessageBadSenderKey": [
-    "Crypto-Key",
-    "appendix-C",
-    "base64url",
     "dh",
+    "Crypto-Key",
+    "base64url",
     "rfc7515",
-    "section-4",
-    "uncompressed"
+    "appendix-C",
+    "uncompressed",
+    "section-4"
   ],
   "dom/chrome/dom/dom.properties:RTCPeerConnectionGetStreamsWarning": [
     "RTCPeerConnection.getLocalStreams",
+    "getRemoteStreams",
     "RTCPeerConnection.getSenders",
-    "getReceivers",
-    "getRemoteStreams"
+    "getReceivers"
   ],
   "dom/chrome/dom/dom.properties:ReadableStreamReadingFailed": [
     "ReadableStream"
@@ -2004,8 +2095,8 @@
     "allow-same-origin"
   ],
   "dom/chrome/dom/dom.properties:RequestStorageAccessPermissionsPolicy": [
-    "Permissions",
-    "storage-access"
+    "storage-access",
+    "Permissions"
   ],
   "dom/chrome/dom/dom.properties:RequestStorageAccessSandboxed": [
     "allow-storage-access-by-user-activation"
@@ -2034,8 +2125,8 @@
     "microtask"
   ],
   "dom/chrome/dom/dom.properties:ScreenFingerprintingProtectionWarning": [
-    "screen.availHeight",
-    "screen.availWidth"
+    "screen.availWidth",
+    "screen.availHeight"
   ],
   "dom/chrome/dom/dom.properties:SelectOptionsLengthAssignmentWarning": [
     "HTMLOptionsCollection.length"
@@ -2044,9 +2135,9 @@
     "Selection.modify"
   ],
   "dom/chrome/dom/dom.properties:ServiceWorkerGraceTimeoutTermination": [
-    "grace",
+    "waitUntil",
     "respondWith",
-    "waitUntil"
+    "grace"
   ],
   "dom/chrome/dom/dom.properties:ServiceWorkerPostMessageStorageError": [
     "postMessage"
@@ -2058,9 +2149,9 @@
     "setHTML"
   ],
   "dom/chrome/dom/dom.properties:SpeculationFailed2": [
-    "Glossary",
     "document.write",
     "en-US",
+    "Glossary",
     "speculative_parsing"
   ],
   "dom/chrome/dom/dom.properties:SpeechRecognitionBlockedByAIControlsWarning": [
@@ -2073,16 +2164,15 @@
   ],
   "dom/chrome/dom/dom.properties:SpeechRecognitionLangDefaultedToUserLanguageWarning": [
     "SpeechRecognition.lang",
-    "SpeechRecognition.lang",
     "lang"
   ],
   "dom/chrome/dom/dom.properties:SyncXMLHttpRequestDeprecatedWarning": [
-    "sync-warning",
-    "xhr.spec.whatwg.org"
+    "xhr.spec.whatwg.org",
+    "sync-warning"
   ],
   "dom/chrome/dom/dom.properties:TargetPrincipalDoesNotMatch": [
-    "DOMWindow",
-    "postMessage"
+    "postMessage",
+    "DOMWindow"
   ],
   "dom/chrome/dom/dom.properties:UnsupportedEntryTypesIgnored": [
     "entryTypes"
@@ -2099,8 +2189,8 @@
   ],
   "dom/chrome/dom/dom.properties:UseSendBeaconDuringUnloadAndPagehideWarning": [
     "navigator.sendBeacon",
-    "pagehide",
-    "unload"
+    "unload",
+    "pagehide"
   ],
   "dom/chrome/dom/dom.properties:WebExtContentScriptModuleSourceNotAllowed": [
     "moz-extension"
@@ -2109,38 +2199,37 @@
     "browser.runtime.lastError"
   ],
   "dom/chrome/dom/dom.properties:Window_Cc_ontrollersWarning": [
-    "Controllers",
-    "window.controllers"
+    "window.controllers",
+    "Controllers"
   ],
   "dom/chrome/dom/dom.properties:XSLTDeprecatedWarning": [
     "github.com",
-    "issues",
     "mozilla",
-    "standards-positions"
+    "standards-positions",
+    "issues"
   ],
   "dom/chrome/layout/HtmlForm.properties:CannotEncodeAllUnicode": [
-    "accept-charset",
     "form",
+    "accept-charset",
     "utf-8"
   ],
   "dom/chrome/layout/HtmlForm.properties:ForgotFileEnctypeWarning": [
-    "enctype",
-    "form-data",
     "method",
-    "multipart"
+    "enctype",
+    "multipart",
+    "form-data"
   ],
   "dom/chrome/layout/HtmlForm.properties:ForgotPostWarning": [
     "enctype",
-    "method",
     "method"
   ],
   "dom/chrome/layout/css.properties:MimeNotCss": [
-    "css",
-    "text"
+    "text",
+    "css"
   ],
   "dom/chrome/layout/css.properties:MimeNotCssWarn": [
-    "css",
-    "text"
+    "text",
+    "css"
   ],
   "dom/chrome/layout/css.properties:PEImportantDeclError": [
     "important"
@@ -2155,12 +2244,12 @@
     "featureless"
   ],
   "dom/chrome/layout/css.properties:PEPRInheritsFieldInvalid": [
-    "inherits",
-    "property"
+    "property",
+    "inherits"
   ],
   "dom/chrome/layout/css.properties:PEPRInheritsFieldMissing": [
-    "inherits",
-    "property"
+    "property",
+    "inherits"
   ],
   "dom/chrome/layout/css.properties:PEPRSyntaxFieldEmptyInput": [
     "property"
@@ -2172,7 +2261,6 @@
     "action"
   ],
   "dom/chrome/layout/css.properties:PEUnknownAtRule": [
-    "at-rule",
     "at-rule"
   ],
   "dom/chrome/layout/css.properties:PEUnknownFontDesc": [
@@ -2187,20 +2275,20 @@
     "dotted"
   ],
   "dom/chrome/layout/htmlparser.properties:EncDetectorReload": [
-    "mark",
-    "order"
+    "order",
+    "mark"
   ],
   "dom/chrome/layout/htmlparser.properties:EncDetectorReloadPlain": [
-    "mark",
-    "order"
+    "order",
+    "mark"
   ],
   "dom/chrome/layout/htmlparser.properties:EncErrorFrame": [
-    "mark",
-    "order"
+    "order",
+    "mark"
   ],
   "dom/chrome/layout/htmlparser.properties:EncErrorFramePlain": [
-    "mark",
-    "order"
+    "order",
+    "mark"
   ],
   "dom/chrome/layout/htmlparser.properties:EncMetaAfterHeadInKilobyte": [
     "head"
@@ -2212,16 +2300,16 @@
     "head"
   ],
   "dom/chrome/layout/htmlparser.properties:EncMetaUserDefined": [
-    "windows-1252",
-    "x-user-defined"
+    "x-user-defined",
+    "windows-1252"
   ],
   "dom/chrome/layout/htmlparser.properties:EncNoDecl": [
-    "mark",
-    "order"
+    "order",
+    "mark"
   ],
   "dom/chrome/layout/htmlparser.properties:EncNoDeclPlain": [
-    "mark",
-    "order"
+    "order",
+    "mark"
   ],
   "dom/chrome/layout/htmlparser.properties:EncSpeculationFailMeta": [
     "head"
@@ -2236,8 +2324,8 @@
     "escape"
   ],
   "dom/chrome/layout/htmlparser.properties:errBadStartTagInNoscriptInHead": [
-    "head",
-    "noscript"
+    "noscript",
+    "head"
   ],
   "dom/chrome/layout/htmlparser.properties:errDisallowedProcessingInstructionTarget": [
     "xml",
@@ -2253,7 +2341,6 @@
     "head"
   ],
   "dom/chrome/layout/htmlparser.properties:errFormWhenFormOpen": [
-    "form",
     "form"
   ],
   "dom/chrome/layout/htmlparser.properties:errFramesetStart": [
@@ -2293,8 +2380,8 @@
     "frameset"
   ],
   "dom/chrome/layout/htmlparser.properties:errNonSpaceInNoscriptInHead": [
-    "head",
-    "noscript"
+    "noscript",
+    "head"
   ],
   "dom/chrome/layout/htmlparser.properties:errQuirkyDoctype": [
     "Quirks"
@@ -2333,10 +2420,10 @@
     "current-color"
   ],
   "dom/chrome/layout/layout_errors.properties:CompositorAnimationWarningHasRenderingObserver": [
+    "observer",
     "-moz-element",
     "clipping",
-    "masking",
-    "observer"
+    "masking"
   ],
   "dom/chrome/layout/layout_errors.properties:CompositorAnimationWarningNonScalingStroke": [
     "non-scaling-stroke"
@@ -2358,42 +2445,41 @@
   ],
   "dom/chrome/layout/layout_errors.properties:ImageMapPolyOddNumberOfCoords": [
     "x1",
-    "x2",
     "y1",
+    "x2",
     "y2"
   ],
   "dom/chrome/layout/layout_errors.properties:ImageMapPolyWrongNumberOfCoords": [
-    "format",
     "x1",
-    "x2",
     "y1",
-    "y2"
+    "x2",
+    "y2",
+    "format"
   ],
   "dom/chrome/layout/layout_errors.properties:ImageMapRectBoundsError": [
-    "bottom",
     "left",
-    "right"
+    "right",
+    "bottom"
   ],
   "dom/chrome/layout/layout_errors.properties:PrincipalWritingModePropagationWarning": [
-    "Principal",
-    "The",
-    "Writing",
-    "css-writing-modes-3",
-    "direction",
-    "principal-flow",
-    "root",
-    "text-orientation",
     "writing-mode",
-    "www.w3.org"
+    "direction",
+    "text-orientation",
+    "root",
+    "The",
+    "Principal",
+    "Writing",
+    "www.w3.org",
+    "css-writing-modes-3",
+    "principal-flow"
   ],
   "dom/chrome/layout/layout_errors.properties:ScrollAnchoringDisabledInContainer": [
-    "anchoring",
     "scroll",
-    "scroll"
+    "anchoring"
   ],
   "dom/chrome/layout/layout_errors.properties:ScrollLinkedEffectFound3": [
-    "panning",
     "scroll-linked",
+    "panning",
     "scroll-linked_effects.html"
   ],
   "dom/chrome/layout/xmlparser.properties:24": [
@@ -2436,13 +2522,13 @@
     "unsafe-hashes"
   ],
   "dom/chrome/security/csp.properties:CSPInlineScriptViolation2": [
-    "nonce",
-    "sha256-"
+    "sha256-",
+    "nonce"
   ],
   "dom/chrome/security/csp.properties:CSPInlineStyleViolation2": [
-    "nonce",
     "sha256-",
-    "unsafe-hashes"
+    "unsafe-hashes",
+    "nonce"
   ],
   "dom/chrome/security/csp.properties:CSPROEvalScriptViolation": [
     "eval",
@@ -2453,13 +2539,13 @@
     "unsafe-hashes"
   ],
   "dom/chrome/security/csp.properties:CSPROInlineScriptViolation2": [
-    "nonce",
-    "sha256-"
+    "sha256-",
+    "nonce"
   ],
   "dom/chrome/security/csp.properties:CSPROInlineStyleViolation2": [
-    "nonce",
     "sha256-",
-    "unsafe-hashes"
+    "unsafe-hashes",
+    "nonce"
   ],
   "dom/chrome/security/csp.properties:CSPROTrustedTypesPolicyViolation": [
     "Trusted",
@@ -2467,8 +2553,8 @@
   ],
   "dom/chrome/security/csp.properties:CSPROTrustedTypesSinkViolation": [
     "injection",
-    "require-trusted-types-for",
-    "sink"
+    "sink",
+    "require-trusted-types-for"
   ],
   "dom/chrome/security/csp.properties:CSPROWasmEvalScriptViolation": [
     "wasm-unsafe-eval",
@@ -2480,8 +2566,8 @@
   ],
   "dom/chrome/security/csp.properties:CSPTrustedTypesSinkViolation": [
     "injection",
-    "require-trusted-types-for",
-    "sink"
+    "sink",
+    "require-trusted-types-for"
   ],
   "dom/chrome/security/csp.properties:CSPWasmEvalScriptViolation": [
     "wasm-unsafe-eval",
@@ -2500,8 +2586,8 @@
     "strict-dynamic"
   ],
   "dom/chrome/security/csp.properties:ignoringSrcWithinNonceOrHashDirective": [
-    "hash-source",
-    "nonce-source"
+    "nonce-source",
+    "hash-source"
   ],
   "dom/chrome/security/csp.properties:ignoringStrictDynamic": [
     "script-src"
@@ -2526,22 +2612,22 @@
     "report-to"
   ],
   "dom/chrome/security/csp.properties:strictDynamicButNoHashOrNonce": [
-    "nonce",
-    "strict-dynamic"
+    "strict-dynamic",
+    "nonce"
   ],
   "dom/chrome/security/security.properties:BlockImportScriptsWithWrongMimeType": [
     "importScripts"
   ],
   "dom/chrome/security/security.properties:BlockMixedActiveContent": [
-    "active",
-    "mixed"
+    "mixed",
+    "active"
   ],
   "dom/chrome/security/security.properties:BlockMixedDisplayContent": [
     "mixed"
   ],
   "dom/chrome/security/security.properties:BothAllowScriptsAndSameOriginPresent": [
-    "allow-same-origin",
-    "allow-scripts"
+    "allow-scripts",
+    "allow-same-origin"
   ],
   "dom/chrome/security/security.properties:BothAllowTopNavigationAndUserActivationPresent": [
     "allow-top-navigation",
@@ -2549,8 +2635,6 @@
   ],
   "dom/chrome/security/security.properties:CORSAllowHeaderFromPreflightDeprecation": [
     "Access-Control-Allow-Headers",
-    "Access-Control-Allow-Headers",
-    "Authorization",
     "Authorization"
   ],
   "dom/chrome/security/security.properties:CORSExternalRedirectNotAllowed": [
@@ -2616,11 +2700,11 @@
     "unsafe-url"
   ],
   "dom/chrome/security/security.properties:RestrictBrowserEvalUsage": [
+    "eval",
+    "eval-like",
     "Parent",
     "Process",
-    "System",
-    "eval",
-    "eval-like"
+    "System"
   ],
   "dom/chrome/security/security.properties:RunningClearSiteDataValue": [
     "Clear-Site-Data"
@@ -2712,12 +2796,12 @@
     "Cross-Origin-Resource-Policy"
   ],
   "netwerk/necko.properties:CookieForeignNoPartitionedError": [
-    "Partitioned",
-    "foreign"
+    "foreign",
+    "Partitioned"
   ],
   "netwerk/necko.properties:CookieForeignNoPartitionedWarning": [
-    "Partitioned",
-    "foreign"
+    "foreign",
+    "Partitioned"
   ],
   "netwerk/necko.properties:CookieRejectedAttributeDomainOversize": [
     "domain"
@@ -2754,8 +2838,8 @@
     "baggage"
   ],
   "security/manager/chrome/pipnss/nsserrors.properties:SEC_ERROR_CERT_USAGES_INVALID": [
-    "field",
-    "usages"
+    "usages",
+    "field"
   ],
   "security/manager/chrome/pipnss/nsserrors.properties:SEC_ERROR_EXTRA_INPUT": [
     "DER-encoded"
@@ -2773,19 +2857,18 @@
     "nodelock"
   ],
   "security/manager/chrome/pipnss/nsserrors.properties:SEC_ERROR_PATH_LEN_CONSTRAINT_INVALID": [
-    "constraint",
+    "path",
     "length",
-    "path"
+    "constraint"
   ],
   "security/manager/chrome/pipnss/nsserrors.properties:SSL_ERROR_MISSING_EXTENDED_MASTER_SECRET": [
-    "correct",
     "extended_master_secret"
   ],
   "security/manager/chrome/pipnss/nsserrors.properties:SSL_ERROR_NEXT_PROTOCOL_NO_CALLBACK": [
-    "callback",
-    "negotiation",
     "next",
-    "protocol"
+    "protocol",
+    "negotiation",
+    "callback"
   ],
   "security/manager/chrome/pipnss/nsserrors.properties:SSL_ERROR_RX_MALFORMED_FINISHED": [
     "Finished"
@@ -2827,8 +2910,8 @@
     "smart"
   ],
   "security/manager/security/certificates/deviceManager.ftl:load-module-help-root-certs-module-name.value": [
-    "Certs",
-    "Root"
+    "Root",
+    "Certs"
   ],
   "toolkit/chrome/autoconfig/autoconfig.properties:autoConfigMsg": [
     "Netscape.cfg"
@@ -2843,22 +2926,22 @@
     "Image"
   ],
   "toolkit/chrome/mozapps/downloads/unknownContentType.properties:pdfExtHandlerDescription": [
+    "Portable",
     "Document",
-    "Format",
-    "Portable"
+    "Format"
   ],
   "toolkit/chrome/mozapps/downloads/unknownContentType.properties:svgExtHandlerDescription": [
-    "Graphics",
     "Scalable",
-    "Vector"
+    "Vector",
+    "Graphics"
   ],
   "toolkit/chrome/mozapps/downloads/unknownContentType.properties:webpExtHandlerDescription": [
     "WebP"
   ],
   "toolkit/chrome/mozapps/downloads/unknownContentType.properties:xmlExtHandlerDescription": [
     "Extensible",
-    "Language",
-    "Markup"
+    "Markup",
+    "Language"
   ],
   "toolkit/chrome/mozapps/update/updates.properties:patchApplyFailure": [
     "patch"
@@ -2873,27 +2956,27 @@
     "inference"
   ],
   "toolkit/toolkit/about/aboutAddons.ftl:mlmodel-addon-detail-model-card-link-label": [
-    "Face",
-    "Hugging"
+    "Hugging",
+    "Face"
   ],
   "toolkit/toolkit/about/aboutAddons.ftl:plugins-openh264-description": [
     "codec",
     "www.openh264.org"
   ],
   "toolkit/toolkit/about/aboutAddons.ftl:plugins-openh264-name": [
-    "Cisco",
     "Codec",
-    "Inc",
     "OpenH264",
-    "Systems"
+    "Cisco",
+    "Systems",
+    "Inc"
   ],
   "toolkit/toolkit/about/aboutAddons.ftl:plugins-widevine-description": [
     "www.w3.org"
   ],
   "toolkit/toolkit/about/aboutAddons.ftl:plugins-widevine-name": [
+    "Widevine",
     "Decryption",
-    "Inc",
-    "Widevine"
+    "Inc"
   ],
   "toolkit/toolkit/about/aboutCompat.ftl:label-smartblock": [
     "SmartBlock"
@@ -2908,10 +2991,10 @@
     "telemetry"
   ],
   "toolkit/toolkit/about/aboutGlean.ftl:about-glean-adhoc-explanation2": [
-    "Glean.metricCategory.metricName.testGetValue",
     "glean",
-    "metric.category.metric_name",
-    "testGetValue"
+    "testGetValue",
+    "Glean.metricCategory.metricName.testGetValue",
+    "metric.category.metric_name"
   ],
   "toolkit/toolkit/about/aboutGlean.ftl:about-glean-adhoc-note": [
     "camelCase"
@@ -2934,9 +3017,12 @@
   "toolkit/toolkit/about/aboutLogging.ftl:about-logging-log-tutorial": [
     "Logging"
   ],
+  "toolkit/toolkit/about/aboutLogging.ftl:about-logging-preset-ime-description": [
+    "Method"
+  ],
   "toolkit/toolkit/about/aboutLogging.ftl:about-logging-preset-ml-description": [
-    "learning",
-    "machine"
+    "machine",
+    "learning"
   ],
   "toolkit/toolkit/about/aboutLogging.ftl:about-logging-preset-ml-label": [
     "Machine",
@@ -2967,9 +3053,8 @@
     "logging"
   ],
   "toolkit/toolkit/about/aboutLogging.ftl:about-logging-uploading-progress": [
+    "percent",
     "maximumSignificantDigits",
-    "percent",
-    "percent",
     "style"
   ],
   "toolkit/toolkit/about/aboutNetworking.ftl:about-networking-alt-svc": [
@@ -2993,29 +3078,34 @@
   "toolkit/toolkit/about/aboutNetworking.ftl:about-networking-ssl-tokens-certificate": [
     "Cert"
   ],
+  "toolkit/toolkit/about/aboutNetworking.ftl:about-networking-ssl-tokens-certs-heading": [
+    "Cert"
+  ],
   "toolkit/toolkit/about/aboutNetworking.ftl:about-networking-ssl-tokens-ev-status": [
+    "Cert"
+  ],
+  "toolkit/toolkit/about/aboutNetworking.ftl:about-networking-ssl-tokens-summary-certs-term": [
     "Cert"
   ],
   "toolkit/toolkit/about/aboutNetworking.ftl:about-networking-websockets": [
     "WebSocket"
   ],
   "toolkit/toolkit/about/aboutProcesses.ftl:about-processes-cpu": [
+    "percent",
     "maximumSignificantDigits",
-    "percent",
-    "percent",
     "style"
   ],
   "toolkit/toolkit/about/aboutProcesses.ftl:about-processes-cpu-almost-idle.title": [
-    "maximumFractionDigits",
-    "total"
+    "total",
+    "maximumFractionDigits"
   ],
   "toolkit/toolkit/about/aboutProcesses.ftl:about-processes-cpu-fully-idle.title": [
-    "maximumFractionDigits",
-    "total"
+    "total",
+    "maximumFractionDigits"
   ],
   "toolkit/toolkit/about/aboutProcesses.ftl:about-processes-cpu.title": [
-    "maximumFractionDigits",
-    "total"
+    "total",
+    "maximumFractionDigits"
   ],
   "toolkit/toolkit/about/aboutProcesses.ftl:about-processes-fork-server-process": [
     "Fork"
@@ -3038,15 +3128,15 @@
     "minimumFractionDigits"
   ],
   "toolkit/toolkit/about/aboutProcesses.ftl:about-processes-total-memory-size-changed": [
-    "maximumFractionDigits",
-    "total"
+    "total",
+    "maximumFractionDigits"
   ],
   "toolkit/toolkit/about/aboutProcesses.ftl:about-processes-total-memory-size-changed.title": [
     "maximumFractionDigits"
   ],
   "toolkit/toolkit/about/aboutProcesses.ftl:about-processes-total-memory-size-no-change": [
-    "maximumFractionDigits",
-    "total"
+    "total",
+    "maximumFractionDigits"
   ],
   "toolkit/toolkit/about/aboutProcesses.ftl:about-processes-utility-actor-hw-inference": [
     "Accelerated",
@@ -3059,8 +3149,8 @@
     "Engine"
   ],
   "toolkit/toolkit/about/aboutProcesses.ftl:about-processes-utility-actor-pkcs11-module": [
-    "Helper",
-    "Module"
+    "Module",
+    "Helper"
   ],
   "toolkit/toolkit/about/aboutProcesses.ftl:about-processes-web-isolated-property-serviceworker": [
     "serviceworker"
@@ -3099,8 +3189,8 @@
     "Tiling"
   ],
   "toolkit/toolkit/about/aboutSupport.ftl:content-win32k-lockdown-state": [
-    "Lockdown",
-    "Win32k"
+    "Win32k",
+    "Lockdown"
   ],
   "toolkit/toolkit/about/aboutSupport.ftl:fission-status-disabled-by-default": [
     "impostaz"
@@ -3139,13 +3229,13 @@
     "System"
   ],
   "toolkit/toolkit/about/aboutSupport.ftl:off-main-thread-paint-enabled": [
-    "Main",
     "Off",
+    "Main",
     "Painting"
   ],
   "toolkit/toolkit/about/aboutSupport.ftl:off-main-thread-paint-worker-count": [
-    "Main",
     "Off",
+    "Main",
     "Painting"
   ],
   "toolkit/toolkit/about/aboutSupport.ftl:place-database-last-idle-maintenance-data": [
@@ -3229,8 +3319,8 @@
   ],
   "toolkit/toolkit/about/aboutWebauthn.ftl:about-webauthn-auth-info-max-ser-large-blob-array": [
     "array",
-    "blob",
-    "large"
+    "large",
+    "blob"
   ],
   "toolkit/toolkit/about/aboutWebauthn.ftl:about-webauthn-auth-info-vendor-prototype-config-commands": [
     "vendor"
@@ -3243,8 +3333,8 @@
     "MakeCredential"
   ],
   "toolkit/toolkit/about/aboutWebauthn.ftl:about-webauthn-auth-option-nomcgapermissionswithclientpin": [
-    "GetAssertion",
-    "MakeCredential"
+    "MakeCredential",
+    "GetAssertion"
   ],
   "toolkit/toolkit/about/aboutWebauthn.ftl:about-webauthn-auth-option-pinuvauthtoken": [
     "pinUvAuthToken"
@@ -3343,10 +3433,6 @@
     "View"
   ],
   "toolkit/toolkit/branding/brandings.ftl:-smart-window-brand-name": [
-    "plural-form",
-    "smart",
-    "smart",
-    "smart",
     "smart"
   ],
   "toolkit/toolkit/branding/brandings.ftl:-translations-brand-name": [
@@ -3382,8 +3468,8 @@
     "Warp"
   ],
   "toolkit/toolkit/firefoxlabs/features.ftl:experimental-features-semantic-history-search-description": [
-    "Learning",
-    "Machine"
+    "Machine",
+    "Learning"
   ],
   "toolkit/toolkit/firefoxlabs/features.ftl:experimental-features-tab-notes-description": [
     "post-it"
@@ -3405,8 +3491,8 @@
     "MasterCard"
   ],
   "toolkit/toolkit/formautofill/formAutofill.ftl:autofill-card-network-unionpay": [
-    "Pay",
-    "Union"
+    "Union",
+    "Pay"
   ],
   "toolkit/toolkit/formautofill/formAutofill.ftl:autofill-card-network-visa": [
     "Visa"
@@ -3420,8 +3506,8 @@
     "tracker"
   ],
   "toolkit/toolkit/global/cspErrors.ftl:csp-error-illegal-host-wildcard": [
-    ".com",
-    "wildcard"
+    "wildcard",
+    ".com"
   ],
   "toolkit/toolkit/global/datetimebox.ftl:datetime-day-placeholder": [
     "gg"
@@ -3435,13 +3521,34 @@
   "toolkit/toolkit/global/extensions.ftl:webext-site-perms-midi-sysex": [
     "SysEx"
   ],
+  "toolkit/toolkit/global/keys.ftl:keyboard-key-backspace": [
+    "Backspace"
+  ],
+  "toolkit/toolkit/global/keys.ftl:keyboard-key-command-or-win": [
+    "Win"
+  ],
+  "toolkit/toolkit/global/keys.ftl:keyboard-key-delete": [
+    "Canc"
+  ],
+  "toolkit/toolkit/global/keys.ftl:keyboard-key-insert": [
+    "Ins"
+  ],
+  "toolkit/toolkit/global/keys.ftl:keyboard-key-page-down": [
+    "Pag"
+  ],
+  "toolkit/toolkit/global/keys.ftl:keyboard-key-page-up": [
+    "Pag"
+  ],
+  "toolkit/toolkit/global/keys.ftl:keyboard-key-tab": [
+    "Tab"
+  ],
   "toolkit/toolkit/global/mozFiveStar.ftl:moz-five-star-rating-rate-text.title": [
-    "maximumFractionDigits",
-    "rating"
+    "rating",
+    "maximumFractionDigits"
   ],
   "toolkit/toolkit/global/mozFiveStar.ftl:moz-five-star-rating.title": [
-    "maximumFractionDigits",
-    "rating"
+    "rating",
+    "maximumFractionDigits"
   ],
   "toolkit/toolkit/global/processTypes.ftl:process-type-forkserver": [
     "Fork"
@@ -3467,12 +3574,12 @@
     "caffe"
   ],
   "toolkit/toolkit/neterror/netError.ftl:certerror-coep-learn-more": [
-    "Embedder",
-    "Origin"
+    "Origin",
+    "Embedder"
   ],
   "toolkit/toolkit/neterror/netError.ftl:certerror-coop-learn-more": [
-    "Opener",
-    "Origin"
+    "Origin",
+    "Opener"
   ],
   "toolkit/toolkit/neterror/nsserrors.ftl:mozilla-pkix-error-key-pinning-failure": [
     "pinset"
@@ -3494,8 +3601,8 @@
     "baggage"
   ],
   "toolkit/toolkit/neterror/nsserrors.ftl:sec-error-cert-usages-invalid": [
-    "field",
-    "usages"
+    "usages",
+    "field"
   ],
   "toolkit/toolkit/neterror/nsserrors.ftl:sec-error-extra-input": [
     "DER-encoded"
@@ -3513,19 +3620,18 @@
     "nodelock"
   ],
   "toolkit/toolkit/neterror/nsserrors.ftl:sec-error-path-len-constraint-invalid": [
-    "constraint",
+    "path",
     "length",
-    "path"
+    "constraint"
   ],
   "toolkit/toolkit/neterror/nsserrors.ftl:ssl-error-missing-extended-master-secret": [
-    "correct",
     "extended_master_secret"
   ],
   "toolkit/toolkit/neterror/nsserrors.ftl:ssl-error-next-protocol-no-callback": [
-    "callback",
-    "negotiation",
     "next",
-    "protocol"
+    "protocol",
+    "negotiation",
+    "callback"
   ],
   "toolkit/toolkit/neterror/nsserrors.ftl:ssl-error-rx-malformed-finished": [
     "Finished"
@@ -3559,8 +3665,8 @@
     "maximumSignificantDigits"
   ],
   "toolkit/toolkit/pdfviewer/viewer.ftl:pdfjs-document-properties-size-mb": [
-    "maximumSignificantDigits",
-    "mb"
+    "mb",
+    "maximumSignificantDigits"
   ],
   "toolkit/toolkit/pdfviewer/viewer.ftl:pdfjs-editor-alt-text-dialog-description": [
     "text"
@@ -3569,7 +3675,7 @@
     "minimumFractionDigits"
   ],
   "toolkit/toolkit/updates/backgroundupdate.ftl:backgroundupdate-task-description": [
-    "BackgroundAppUpdate",
-    "Update"
+    "Update",
+    "BackgroundAppUpdate"
   ]
 }
